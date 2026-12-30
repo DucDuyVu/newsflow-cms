@@ -1,0 +1,6 @@
+@NewsFlow.API_HostAddress = http://localhost:5231
+
+GET {{NewsFlow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
